@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+message: "If you use this software or the archived data, please cite both the paper and this archive."
+title: "whitecap-breaking-timescale: data and figure code for Defining the Breaking Wave Timescale"
+abstract: >-
+  Processed whitecap statistics and the Python code that produces every figure
+  in the accompanying paper, which defines the breaking wave timescale linking
+  whitecap coverage to Phillips' breaking crest length distribution.
+type: software
+version: 1.0.0
+# date-released and doi are filled in by Zenodo when the GitHub release is made.
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/<OWNER>/whitecap-breaking-timescale"
+keywords:
+  - wave breaking
+  - whitecap coverage
+  - breaking crest length distribution
+  - air-sea interaction
+  - stereo imaging
+authors:
+  - family-names: Tian
+    given-names: Zhanyuan
+    affiliation: "Department of Civil Engineering, Imperial College London, London, UK"
+  - family-names: Bergamasco
+    given-names: Filippo
+    affiliation: "Ca' Foscari University of Venice, Venice, Italy"
+  - family-names: Pistellato
+    given-names: Mara
+    affiliation: "Ca' Foscari University of Venice, Venice, Italy"
+  - family-names: Benetazzo
+    given-names: Alvise
+    affiliation: "Istituto di Scienze Marine (ISMAR), Consiglio Nazionale delle Ricerche (CNR), Venice, Italy"
+  - family-names: Barbariol
+    given-names: Francesco
+    affiliation: "Istituto di Scienze Marine (ISMAR), Consiglio Nazionale delle Ricerche (CNR), Venice, Italy"
+  - family-names: Peach
+    given-names: Joe
+    affiliation: "Department of Civil Engineering, Imperial College London, London, UK"
+  - family-names: Valero
+    given-names: Daniel
+    affiliation: "Department of Civil Engineering, Imperial College London, London, UK"
+  - family-names: Callaghan
+    given-names: Adrian H.
+    affiliation: "Department of Civil Engineering, Imperial College London, London, UK"
+preferred-citation:
+  type: article
+  title: "Defining the Breaking Wave Timescale to Link Whitecap Coverage and Phillips' Breaking Crest Length Distribution"
+  journal: "Journal of Geophysical Research: Oceans"
+  year: 2026
+  authors:
+    - family-names: Tian
+      given-names: Zhanyuan
+    - family-names: Bergamasco
+      given-names: Filippo
+    - family-names: Pistellato
+      given-names: Mara
+    - family-names: Benetazzo
+      given-names: Alvise
+    - family-names: Barbariol
+      given-names: Francesco
+    - family-names: Peach
+      given-names: Joe
+    - family-names: Valero
+      given-names: Daniel
+    - family-names: Callaghan
+      given-names: Adrian H.
