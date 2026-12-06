@@ -1,10 +1,4 @@
-# Versions the figures in the paper were produced with (Python 3.11.10).
-# Later minor versions should work; these are what was used.
+# Versions the figures were produced with (Python 3.11.10); later versions should work.
 numpy==2.2.2
-scipy==1.15.1
-matplotlib==3.10.0
 pandas==2.2.3
-
-# Used only by figure_panel_frames.py, to tile the panels of a multi-part
-# figure into the single file AGU requires at revision.
-pymupdf==1.28.0
+matplotlib==3.10.0

@@ -1,16 +1,16 @@
 cff-version: 1.2.0
 message: "If you use this software or the archived data, please cite both the paper and this archive."
-title: "whitecap-breaking-timescale: data and figure code for Defining the Breaking Wave Timescale"
+title: "whitecap-breaking-timescale: data and figure scripts for Defining the Breaking Wave Timescale"
 abstract: >-
-  Processed whitecap statistics and the Python code that produces every figure
-  in the accompanying paper, which defines the breaking wave timescale linking
-  whitecap coverage to Phillips' breaking crest length distribution.
+  The data plotted in every figure of the accompanying paper, which defines the
+  breaking wave timescale linking whitecap coverage to Phillips' breaking crest
+  length distribution, and one Python script per figure that draws it.
 type: software
-version: 1.0.0
-# date-released and doi are filled in by Zenodo when the GitHub release is made.
-date-released: 2026-12-03
+version: 2.0.0
+# Zenodo adds the DOI of each version when the GitHub release is made.
+date-released: 2026-12-06
 license: MIT
-repository-code: "https://github.com/<OWNER>/whitecap-breaking-timescale"
+repository-code: "https://github.com/No-strum/whitecap-breaking-timescale"
 keywords:
   - wave breaking
   - whitecap coverage
